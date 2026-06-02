@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: "Geologica", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0,
+    "SHRP" 0;
+
+    scroll-behavior: smooth;
+}
+
+body {
+    /* Fundo escuro com um gradiente radial suave imitando a luz central da imagem */
+    background: radial-gradient(circle at center, #0f2b46 0%, #030812 100%);
+    min-height: 100vh;
+    color: #b4e6ff;
+    padding: 1.5rem;
+}
+
+/*
+=========================
+   TOPO
+=========================
+*/
+
+.main-header {
+    height: 7rem;
+    /* Efeito de vidro/translúcido escuro */
+    background: rgba(15, 43, 70, 0.4);
+    backdrop-filter: blur(8px);
+    
+    /* Borda brilhante em ciano neon */
+    border: 2px solid #4cf1ff;
+    border-radius: 18px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 1rem 2rem;
+
+    /* Sombra externa simulando o brilho (glow) */
+    box-shadow: 0 0 20px rgba(76, 241, 255, 0.2), inset 0 0 10px rgba(76, 241, 255, 0.1);
+}
+
+.header-photo {
+    width: 6rem;
+    height: 6rem;
+    object-fit: cover;
+
+    border-radius: 14px;
+    border: 2px solid #4cf1ff;
+    background-color: #030812;
+    
+    box-shadow: 0 0 10px rgba(76, 241, 255, 0.3);
+}
+
+.title {
+    color: #4cf1ff;
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    /* Texto brilhante imitando o título "OSI Model" */
+    text-shadow: 0 0 10px rgba(76, 241, 255, 0.7), 0 0 20px rgba(76, 241, 255, 0.4);
+}
+
+.user {
+    color: #a3d9ff;
+    font-size: 1.7rem;
+    font-weight: 500;
+}
+
+/*
+=========================
+   CONTENT
+=========================
+*/
+
+.content-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 1rem;
+    margin-top: 3rem;
+
+    /* Camada base escura e translúcida */
+    background-color: rgba(4, 18, 38, 0.6);
+    padding: 2rem;
+
+    border-radius: 20px;
+    border: 1px solid rgba(76, 241, 255, 0.2);
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.8), 0 0 15px rgba(76, 241, 255, 0.05);
+}
+
+/*
+=========================
+   INPUT
+=========================
+*/
+
+.input-field, .textarea-field {
+    padding: 14px 18px;
+    width: 320px;
+
+    border: 1px solid #1c6b8c;
+    border-radius: 10px;
+
+    /* Fundo de input escuro */
+    background-color: rgba(2, 10, 24, 0.8);
+
+    font-size: 1rem;
+    color: #4cf1ff;
+
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.input-field::placeholder, .textarea-field::placeholder {
+    color: #1c6b8c;
+}
+
+.input-field:focus, .textarea-field:focus {
+    border-color: #4cf1ff;
+    box-shadow: 0 0 12px rgba(76, 241, 255, 0.4);
+    background-color: rgba(4, 18, 38, 0.9);
+}
+
+/*
+=========================
+   BOTÕES
+=========================
+*/
+
+.request-btn {
+    padding: 14px 22px;
+
+    /* Botão com estilo cyber/holográfico */
+    background: rgba(28, 107, 140, 0.3);
+    border: 1px solid #4cf1ff;
+
+    color: #4cf1ff;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    box-shadow: 0 0 10px rgba(76, 241, 255, 0.1);
+}
+
+.request-btn:hover {
+    transform: translateY(-2px);
+    background: rgba(76, 241, 255, 0.2);
+    box-shadow: 0 0 20px rgba(76, 241, 255, 0.5);
+    color: #ffffff;
+    text-shadow: 0 0 8px #ffffff;
+}
+
+/*
+=========================
+   SEÇÃO DE UPLOAD
+=========================
+*/
+
+.upload-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 1rem;
+    margin-top: 2rem;
+
+    background-color: rgba(15, 43, 70, 0.2);
+    padding: 2rem;
+    border-radius: 18px;
+
+    border: 2px dashed #1c6b8c;
+    color: #8ab4f8;
+
+    transition: 0.3s ease;
+}
+
+.upload-section:hover {
+    background-color: rgba(15, 43, 70, 0.4);
+    border-color: #4cf1ff;
+    color: #4cf1ff;
+    box-shadow: inset 0 0 15px rgba(76, 241, 255, 0.1);
+}
+
+/*
+=========================
+   FORMULÁRIO
+=========================
+*/
+
+.hidden {
+    display: none;
+}
+
+.email-form {
+    margin-top: 30px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.textarea-field {
+    min-height: 120px;
+    resize: vertical;
+    width: 100%; /* Ajuste para o formulário */
+}
+
+/*
+=========================
+   RESPONSIVIDADE
+=========================
+*/
+
+@media (max-width: 768px) {
+    .main-header {
+        flex-direction: column;
+        height: auto;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .title {
+        font-size: 2rem;
+    }
+
+    .user {
+        font-size: 1.2rem;
+    }
+
+    .content-body {
+        flex-direction: column;
+    }
+
+    .input-field {
+        width: 100%;
+    }
+}
